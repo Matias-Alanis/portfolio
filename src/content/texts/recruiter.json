@@ -1,0 +1,395 @@
+{
+    "page": "recruiter",
+    "url": "https://bradyhaden.com/?view=recruiter",
+    "title": {
+      "original": "Brady Haden - Senior Software Engineer",
+      "spanish": "Brady Haden - Ingeniero de software sénior"
+    },
+    "shared_interface_text": {
+      "status": {
+        "original": "Available · open to senior software engineering roles",
+        "spanish": "Disponible · abierto a oportunidades para ingenieros de software sénior"
+      },
+      "clearance": {
+        "original": "TS/SCI + Full Scope Poly · active",
+        "spanish": "TS/SCI + polígrafo de alcance completo · vigente"
+      },
+      "location": {
+        "original": "US · Northern Virginia",
+        "spanish": "EE. UU. · Norte de Virginia"
+      },
+      "brand": {
+        "original": "brady haden",
+        "spanish": "brady haden"
+      },
+      "brand_role": {
+        "original": "senior software engineer · microsoft",
+        "spanish": "ingeniero de software sénior · microsoft"
+      },
+      "viewing_as": {
+        "original": "Viewing as",
+        "spanish": "Vista como"
+      },
+      "nav": {
+        "original": "Recruiter / Hiring manager / Engineer",
+        "spanish": "Reclutador / Responsable de contratación / Ingeniero"
+      },
+      "resume": {
+        "original": "résumé.pdf ↓",
+        "spanish": "currículum.pdf ↓"
+      },
+      "skip": {
+        "original": "Skip to content",
+        "spanish": "Saltar al contenido"
+      },
+      "footer_status": {
+        "original": "all systems operational",
+        "spanish": "todos los sistemas operativos"
+      },
+      "footer_name": {
+        "original": "Brady Haden - 2026",
+        "spanish": "Brady Haden - 2026"
+      }
+    },
+    "content": [
+      {
+        "id": "kicker",
+        "original": "// Senior Software Engineer · Microsoft Azure · Active TS/SCI + Full Scope Poly",
+        "spanish": "// Ingeniero de software sénior · Microsoft Azure · TS/SCI + polígrafo de alcance completo vigente"
+      },
+      {
+        "id": "hero_title",
+        "original": "Everything you need, on one screen.",
+        "spanish": "Todo lo que necesitas, en una sola pantalla."
+      },
+      {
+        "id": "hero_lede",
+        "original": "Senior Software Engineer at Microsoft (5 years), currently on Azure Access Point supporting a cross-domain cloud solution (CDS). Active TS/SCI with Full Scope Polygraph. U.S. Air Force veteran.",
+        "spanish": "Ingeniero de software sénior en Microsoft (5 años), actualmente en Azure Access Point, donde brinda soporte a una solución de nube entre dominios (CDS). Cuenta con autorización TS/SCI vigente y polígrafo de alcance completo. Veterano de la Fuerza Aérea de los Estados Unidos."
+      },
+      {
+        "id": "metrics_label",
+        "original": "At a glance",
+        "spanish": "De un vistazo"
+      },
+      {
+        "id": "metric_1",
+        "original": "5+ yrs / software engineering",
+        "spanish": "Más de 5 años / ingeniería de software"
+      },
+      {
+        "id": "metric_2",
+        "original": "Microsoft / current employer",
+        "spanish": "Microsoft / empleador actual"
+      },
+      {
+        "id": "metric_3",
+        "original": "TS/SCI + FSP / active clearance",
+        "spanish": "TS/SCI + FSP / autorización vigente"
+      },
+      {
+        "id": "metric_4",
+        "original": "Available / US · NORTHERN VIRGINIA",
+        "spanish": "Disponible / EE. UU. · NORTE DE VIRGINIA"
+      },
+      {
+        "id": "agenda_label",
+        "original": "On this page",
+        "spanish": "En esta página"
+      },
+      {
+        "id": "agenda_1",
+        "original": "01 Who is this?",
+        "spanish": "01 ¿Quién es esta persona?"
+      },
+      {
+        "id": "agenda_2",
+        "original": "02 What have they shipped?",
+        "spanish": "02 ¿Qué productos o soluciones ha entregado?"
+      },
+      {
+        "id": "agenda_3",
+        "original": "03 What do they know?",
+        "spanish": "03 ¿Qué conocimientos tiene?"
+      },
+      {
+        "id": "agenda_4",
+        "original": "04 Where have they worked?",
+        "spanish": "04 ¿Dónde ha trabajado?"
+      },
+      {
+        "id": "section_01",
+        "original": "Who is this?",
+        "spanish": "¿Quién es esta persona?"
+      },
+      {
+        "id": "snapshot_current_title",
+        "original": "Current title",
+        "spanish": "Cargo actual"
+      },
+      {
+        "id": "snapshot_current",
+        "original": "Senior Software Engineer, Microsoft (Azure) - since Mar 2021",
+        "spanish": "Ingeniero de software sénior, Microsoft (Azure) - desde marzo de 2021"
+      },
+      {
+        "id": "snapshot_experience_title",
+        "original": "Years experience",
+        "spanish": "Años de experiencia"
+      },
+      {
+        "id": "snapshot_experience",
+        "original": "5+ in software engineering; 7 prior in the U.S. Air Force",
+        "spanish": "Más de 5 en ingeniería de software; 7 años previos en la Fuerza Aérea de los Estados Unidos"
+      },
+      {
+        "id": "snapshot_clearance_title",
+        "original": "Clearance",
+        "spanish": "Autorización de seguridad"
+      },
+      {
+        "id": "snapshot_clearance",
+        "original": "Active TS/SCI with Full Scope Polygraph",
+        "spanish": "TS/SCI vigente con polígrafo de alcance completo"
+      },
+      {
+        "id": "snapshot_location_title",
+        "original": "Location",
+        "spanish": "Ubicación"
+      },
+      {
+        "id": "snapshot_location",
+        "original": "United States · Northern Virginia",
+        "spanish": "Estados Unidos · Norte de Virginia"
+      },
+      {
+        "id": "snapshot_skills_title",
+        "original": "Core skills",
+        "spanish": "Competencias principales"
+      },
+      {
+        "id": "snapshot_skills",
+        "original": "C#, .NET, Azure, TypeScript, React, Docker, PostgreSQL, MySQL, Linux, CI/CD, Terraform, distributed systems, API design, observability",
+        "spanish": "C#, .NET, Azure, TypeScript, React, Docker, PostgreSQL, MySQL, Linux, CI/CD, Terraform, sistemas distribuidos, diseño de API y observabilidad"
+      },
+      {
+        "id": "snapshot_looking_title",
+        "original": "Looking for",
+        "spanish": "Busca"
+      },
+      {
+        "id": "snapshot_looking",
+        "original": "Senior software engineer roles",
+        "spanish": "Puestos de ingeniero de software sénior"
+      },
+      {
+        "id": "snapshot_education_title",
+        "original": "Education",
+        "spanish": "Formación académica"
+      },
+      {
+        "id": "snapshot_education",
+        "original": "B.S. Information & Computer Science, Park University",
+        "spanish": "Licenciatura en Información y Ciencias de la Computación, Park University"
+      },
+      {
+        "id": "snapshot_resume_title",
+        "original": "Résumé",
+        "spanish": "Currículum"
+      },
+      {
+        "id": "snapshot_resume",
+        "original": "Download PDF ↓",
+        "spanish": "Descargar PDF ↓"
+      },
+      {
+        "id": "section_02",
+        "original": "What have they shipped?",
+        "spanish": "¿Qué productos o soluciones ha entregado?"
+      },
+      {
+        "id": "shipped_1_title",
+        "original": "Cross-Domain Solution Control Plane",
+        "spanish": "Plano de control de solución entre dominios"
+      },
+      {
+        "id": "shipped_1_desc",
+        "original": "Led the control plane API for a new multi-tenant secure-cloud Platform as a Service (PaaS) offering. Drives $4M monthly recurring revenue.",
+        "spanish": "Lideró la API del plano de control de una nueva oferta de plataforma como servicio (PaaS) de nube segura y multiinquilino. Genera 4 millones de dólares en ingresos recurrentes mensuales."
+      },
+      {
+        "id": "microsoft",
+        "original": "Microsoft",
+        "spanish": "Microsoft"
+      },
+      {
+        "id": "shipped_2_title",
+        "original": "Fleet OS Upgrade Automation",
+        "spanish": "Automatización de actualizaciones del sistema operativo de la flota"
+      },
+      {
+        "id": "shipped_2_desc",
+        "original": "Automated Linux patching across 40,000+ production servers at a sustained 99.98% success rate.",
+        "spanish": "Automatizó la aplicación de parches de Linux en más de 40.000 servidores de producción, con una tasa de éxito sostenida del 99,98 %."
+      },
+      {
+        "id": "shipped_3_title",
+        "original": "Open-Source Security Fix",
+        "spanish": "Corrección de seguridad en software de código abierto"
+      },
+      {
+        "id": "shipped_3_desc",
+        "original": "Coached a fix to an upstream open-source tool, shipped through internal package feeds to secure 900k+ weekly downstream users.",
+        "spanish": "Acompañó y orientó la implementación de una corrección en una herramienta de código abierto upstream, distribuida mediante repositorios internos de paquetes para proteger a más de 900.000 usuarios posteriores por semana."
+      },
+      {
+        "id": "shipped_4_title",
+        "original": "Modern Alchemy Tattoo Co. ↗",
+        "spanish": "Modern Alchemy Tattoo Co. ↗"
+      },
+      {
+        "id": "shipped_4_desc",
+        "original": "Paid client project, 2025. Full site and booking platform the owner maintains themself.",
+        "spanish": "Proyecto pago para un cliente, 2025. Sitio web completo y plataforma de reservas que el propio propietario mantiene."
+      },
+      {
+        "id": "code",
+        "original": "code ↗",
+        "spanish": "código ↗"
+      },
+      {
+        "id": "section_03",
+        "original": "What do they know?",
+        "spanish": "¿Qué conocimientos tiene?"
+      },
+      {
+        "id": "stack_intro",
+        "original": "Full keyword list first, then grouped by real depth.",
+        "spanish": "Primero, la lista completa de palabras clave; luego, agrupadas según el nivel real de dominio."
+      },
+      {
+        "id": "all_technologies",
+        "original": "All technologies",
+        "spanish": "Todas las tecnologías"
+      },
+      {
+        "id": "keywords",
+        "original": "C# · .NET · ASP.NET · Azure · Azure Government · TypeScript · JavaScript · React · Next.js · Node · Docker · Linux · PostgreSQL · MySQL · PowerShell · CI/CD · GitHub Actions · REST API design · Distributed systems · Microservices · Observability · Grafana · Sanity · Zod · Git",
+        "spanish": "C# · .NET · ASP.NET · Azure · Azure Government · TypeScript · JavaScript · React · Next.js · Node · Docker · Linux · PostgreSQL · MySQL · PowerShell · CI/CD · GitHub Actions · diseño de API REST · sistemas distribuidos · microservicios · observabilidad · Grafana · Sanity · Zod · Git"
+      },
+      {
+        "id": "daily",
+        "original": "daily",
+        "spanish": "uso diario"
+      },
+      {
+        "id": "strong",
+        "original": "strong",
+        "spanish": "sólido"
+      },
+      {
+        "id": "familiar",
+        "original": "familiar",
+        "spanish": "familiar"
+      },
+      {
+        "id": "practice",
+        "original": "practice",
+        "spanish": "áreas de práctica"
+      },
+      {
+        "id": "practice_tags",
+        "original": "distributed systems · cloud architecture · air-gapped cloud · API design · CI/CD & IaC · security & compliance · observability · technical mentorship · AI-assisted engineering",
+        "spanish": "sistemas distribuidos · arquitectura cloud · nube aislada (air-gapped) · diseño de API · CI/CD e IaC · seguridad y cumplimiento · observabilidad · mentoría técnica · ingeniería asistida por IA"
+      },
+      {
+        "id": "section_04",
+        "original": "Where have they worked?",
+        "spanish": "¿Dónde ha trabajado?"
+      },
+      {
+        "id": "job_1",
+        "original": "Senior Software Engineer — Microsoft · Azure · Mar 2021 – Present",
+        "spanish": "Ingeniero de software sénior — Microsoft · Azure · mar. 2021 – actualidad"
+      },
+      {
+        "id": "job_2",
+        "original": "Cloud Engineer — John Deere · Jan – Mar 2021",
+        "spanish": "Ingeniero cloud — John Deere · ene. – mar. 2021"
+      },
+      {
+        "id": "job_3",
+        "original": "Full-Stack Software Engineer — LevelUP Code Works · Sep – Dec 2020",
+        "spanish": "Ingeniero de software full-stack — LevelUP Code Works · sep. – dic. 2020"
+      },
+      {
+        "id": "job_4",
+        "original": "Data Analyst — U.S. Air Force · Aug 2014 – Mar 2021",
+        "spanish": "Analista de datos — Fuerza Aérea de los Estados Unidos · ago. 2014 – mar. 2021"
+      },
+      {
+        "id": "clearance_education",
+        "original": "clearance & education",
+        "spanish": "autorización de seguridad y formación académica"
+      },
+      {
+        "id": "active_clearance",
+        "original": "Active TS/SCI with Full Scope Polygraph — current",
+        "spanish": "TS/SCI vigente con polígrafo de alcance completo — vigente"
+      },
+      {
+        "id": "degree_1",
+        "original": "B.S. Information & Computer Science — Park University",
+        "spanish": "Licenciatura en Información y Ciencias de la Computación — Park University"
+      },
+      {
+        "id": "degree_2",
+        "original": "A.A.S. Intelligence Studies — CCAF",
+        "spanish": "Título asociado en Estudios de Inteligencia — CCAF"
+      },
+      {
+        "id": "degree_3",
+        "original": "A.A.S. Aviation Maintenance — CCAF",
+        "spanish": "Título asociado en Mantenimiento Aeronáutico — CCAF"
+      },
+      {
+        "id": "degree_4",
+        "original": "Full-Stack Software Engineering — Galvanize",
+        "spanish": "Ingeniería de software full-stack — Galvanize"
+      },
+      {
+        "id": "section_05",
+        "original": "What's next?",
+        "spanish": "¿Qué sigue?"
+      },
+      {
+        "id": "contact_lede",
+        "original": "Email is fastest. I reply within 24 hours.",
+        "spanish": "La forma más rápida de contactarme es por correo electrónico. Respondo dentro de las 24 horas."
+      },
+      {
+        "id": "get_resume",
+        "original": "GET /resume.pdf · Updated 2026 ↓",
+        "spanish": "GET /resume.pdf · Actualizado en 2026 ↓"
+      },
+      {
+        "id": "get_email",
+        "original": "GET /email · brady.s.haden@gmail.com ↗",
+        "spanish": "GET /email · brady.s.haden@gmail.com ↗"
+      },
+      {
+        "id": "get_linkedin",
+        "original": "GET /linkedin · linkedin.com/in/brady-haden ↗",
+        "spanish": "GET /linkedin · linkedin.com/in/brady-haden ↗"
+      },
+      {
+        "id": "get_github",
+        "original": "GET /github · github.com/bhaden94 ↗",
+        "spanish": "GET /github · github.com/bhaden94 ↗"
+      }
+    ],
+    "notes": {
+      "original": "Text captured from the supplied saved HTML page. Links and technology/product names are preserved.",
+      "spanish": "Traducción al español. Los nombres propios, marcas, tecnologías, siglas y rutas se conservan cuando corresponde."
+    }
+  }

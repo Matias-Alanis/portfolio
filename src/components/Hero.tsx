@@ -7,6 +7,7 @@ export function Hero({
   hero: LensHero;
   settings: SiteSettings;
 }) {
+  console.log(hero);
   return (
     <section className="hero-q" id="s-hero">
       <p className="kicker">{settings.kicker}</p>
@@ -19,7 +20,6 @@ export function Hero({
             <span className="hl">{hero.titleHighlight}</span>
           </>
         ) : null}
-        {hero.titleTail}
       </h1>
 
       <p className="q-hero-lede">{hero.lede}</p>
