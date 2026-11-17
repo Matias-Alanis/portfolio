@@ -24,7 +24,7 @@ export function Hero({
 
       <p className="q-hero-lede">{hero.lede}</p>
 
-      <div className="hero-metrics" aria-label="At a glance">
+      {/* <div className="hero-metrics" aria-label="At a glance">
         {hero.metrics.map((metric, i) => (
           <div key={i}>
             <span className={`m-val${metric.small ? " m-val--sm" : ""}`}>
@@ -34,7 +34,7 @@ export function Hero({
             <span className="m-lab">{metric.label}</span>
           </div>
         ))}
-      </div>
+      </div> */}
 
       <nav className="agenda" aria-label="On this page">
         <ol>

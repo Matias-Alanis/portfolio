@@ -2,29 +2,29 @@
     "page": "hiring_manager",
     "url": "https://bradyhaden.com/?view=hm",
     "title": {
-      "original": "Brady Haden - Senior Software Engineer",
-      "spanish": "Brady Haden - Ingeniero de software sénior"
+      "original": "Matias Alanis - Semi-Senior Software Developer",
+      "spanish": "Matias Alanis - Desarrollador de software semi-senior"
     },
     "shared_interface_text": {
       "status": {
-        "original": "Available · open to senior software engineering roles",
-        "spanish": "Disponible · abierto a oportunidades para ingenieros de software sénior"
+        "original": "Available · open to semi-senior software engineering roles",
+        "spanish": "Disponible · abierto a oportunidades para desarrolladores de software semi-senior"
       },
       "clearance": {
         "original": "TS/SCI + Full Scope Poly · active",
         "spanish": "TS/SCI + polígrafo de alcance completo · vigente"
       },
       "location": {
-        "original": "US · Northern Virginia",
-        "spanish": "EE. UU. · Norte de Virginia"
+        "original": "ARG · Río Cuarto - Córdoba",
+        "spanish": "ARG · Río Cuarto - Córdoba"
       },
       "brand": {
-        "original": "brady haden",
-        "spanish": "brady haden"
+        "original": "matias alanis",
+        "spanish": "matias alanis"
       },
       "brand_role": {
-        "original": "senior software engineer · microsoft",
-        "spanish": "ingeniero de software sénior · microsoft"
+        "original": "semi-senior software developer",
+        "spanish": "desarrollador de software semi-senior"
       },
       "viewing_as": {
         "original": "Viewing as",
@@ -47,16 +47,16 @@
         "spanish": "todos los sistemas operativos"
       },
       "footer_name": {
-        "original": "Brady Haden - 2026",
-        "spanish": "Brady Haden - 2026"
+        "original": "Matias Alanis - 2026",
+        "spanish": "Matias Alanis - 2026"
       }
     },
     "content": [
-      {
-        "id": "kicker",
-        "original": "// Senior Software Engineer · Microsoft Azure · Active TS/SCI + Full Scope Poly",
-        "spanish": "// Ingeniero de software sénior · Microsoft Azure · TS/SCI + polígrafo de alcance completo vigente"
-      },
+        {
+          "id": "kicker",
+          "original": "// Semi-Senior Software Developer",
+          "spanish": "// Desarrollador de software semi-senior"
+        },
       {
         "id": "hero_title",
         "original": "These are the questions I'd want answered. Here are my answers.",
@@ -64,8 +64,8 @@
       },
       {
         "id": "hero_lede",
-        "original": "Five years at Microsoft: hands-on with control-plane, fleet-automation, and migration work for federal and enterprise customers, while mentoring the engineers building it with me.",
-        "spanish": "Cinco años en Microsoft: experiencia práctica en planos de control, automatización de flotas y trabajos de migración para clientes gubernamentales y empresariales, mientras acompaño y formo a los ingenieros que trabajan conmigo."
+        "original": "Semi-Senior Full-Stack Developer with experience delivering frontend and mobile solutions at Vortex, contributing to projects including La Celeste and Carrefour Banco App. Specialized in React Native, TypeScript, JavaScript, and reusable UI architecture, with hands-on experience across the MERN stack, Redux state management, and scalable application development. Currently pursuing Computer Sciences at Universidad Nacional de Río Cuarto, with a focus on software engineering, data management, and system design.",
+        "spanish": "Desarrollador Full-Stack Semi-Senior con orientación al desarrollo frontend y aplicaciones móviles, con experiencia en React Native, JavaScript, TypeScript, componentes de interfaz reutilizables y gestión de estado con Redux. Formé parte de los equipos de desarrollo de Vortex, trabajando con tecnologías del ecosistema MERN, arquitecturas de software escalables y mantenibles, y metodologías ágiles. Actualmente curso la carrera de Ciencias de la Computación, con orientación en gestión y análisis de datos en organizaciones."
       },
       {
         "id": "metrics_label",
@@ -92,6 +92,7 @@
         "original": "900k+ / weekly users secured via an open-source fix",
         "spanish": "Más de 900.000 / usuarios semanales protegidos mediante una corrección de código abierto"
       },
+      
       {
         "id": "agenda_label",
         "original": "On this page",
