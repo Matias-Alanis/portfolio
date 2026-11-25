@@ -29,7 +29,7 @@
     "prebuild": "node scripts/fetch-content.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 4173",
-    "seed": "node scripts/generate-seed.mjs",
+    "seed": "npx tsx scripts/generate-seed.mjs",
     "studio": "sanity dev",
     "studio:deploy": "sanity deploy",
     "predeploy": "npm run build",

@@ -7,5 +7,5 @@ export default defineCliConfig({
     dataset: SANITY_DATASET,
   },
   // Target for `npm run studio:deploy`; without it the CLI prompts each time.
-  studioHost: "bradyhaden-portfolio",
+  studioHost: "matiasalanis-portfolio",
 });

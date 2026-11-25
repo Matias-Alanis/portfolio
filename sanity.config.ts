@@ -12,7 +12,7 @@ const SINGLETONS = ["siteSettings"];
 
 export default defineConfig({
   name: "default",
-  title: "Brady Haden — Portfolio",
+  title: "Matias Alanis — Portfolio",
 
   projectId: SANITY_PROJECT_ID,
   dataset: SANITY_DATASET,
