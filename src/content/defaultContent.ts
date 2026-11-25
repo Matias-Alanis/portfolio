@@ -12,20 +12,20 @@ import type { SiteContent } from "../types";
  */
 export const defaultContent: SiteContent = {
   settings: {
-    name: "Brady Haden",
-    role: "senior software engineer · microsoft",
-    brandMark: "bh",
+    name: "Matias Alanis",
+    role: "Semi-Senior Software Developer",
+    brandMark: "ma",
     kicker:
-      "// Senior Software Engineer · Microsoft Azure · Active TS/SCI + Full Scope Poly",
+      "// Semi-Senior Software Developer",
     defaultLens: "hm",
     isAvailable: true,
     availableLabel: "Available",
-    availability: "open to senior cloud & distributed systems roles",
+    availability: "open to semi-senior software engineering roles",
     unavailableLabel: "Not looking",
     unavailableDetail:
       "happy where I am, but glad to hear about exceptional roles",
-    clearance: "TS/SCI + Full Scope Poly · active",
-    location: "US · Remote",
+    // clearance: "TS/SCI + Full Scope Poly · active",
+    location: "Argentina · Remote",
     pullQuote:
       "Make the architecture clear enough that someone else can own it.",
     keywordsLabel: "All technologies",

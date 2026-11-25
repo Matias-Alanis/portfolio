@@ -180,7 +180,7 @@ export interface SiteSettings {
   availability: string;
   unavailableLabel: string;
   unavailableDetail: string;
-  clearance: string;
+  // clearance: string;
   location: string;
   pullQuote: string;
   keywords: string;

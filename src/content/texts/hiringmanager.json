@@ -530,18 +530,18 @@
       },
       {
         "id": "get_email",
-        "original": "GET /email · brady.s.haden@gmail.com ↗",
-        "spanish": "GET /email · brady.s.haden@gmail.com ↗"
+        "original": "GET /email · matias.alanis.job@gmail.com ↗",
+        "spanish": "GET /email · matias.alanis.job@gmail.com ↗"
       },
       {
         "id": "get_linkedin",
-        "original": "GET /linkedin · linkedin.com/in/brady-haden ↗",
-        "spanish": "GET /linkedin · linkedin.com/in/brady-haden ↗"
+        "original": "GET /linkedin · linkedin.com/in/matiasalanis ↗",
+        "spanish": "GET /linkedin · linkedin.com/in/matiasalanis ↗"
       },
       {
         "id": "get_github",
-        "original": "GET /github · github.com/bhaden94 ↗",
-        "spanish": "GET /github · github.com/bhaden94 ↗"
+        "original": "GET /github · github.com/Matias-Alanis ↗",
+        "spanish": "GET /github · github.com/Matias-Alanis ↗"
       }
     ],
     "notes": {
