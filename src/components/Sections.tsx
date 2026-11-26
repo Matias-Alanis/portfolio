@@ -24,8 +24,9 @@ export function CaseStudyCard({
   lens: LensKey;
 }) {
   const details = lens === "engineer" ? study.engineerDetails : study.hmDetails;
+  console.log(details);
   const tag = lens === "engineer" ? study.tagEngineer : study.tagHm;
-
+console.log(tag);
   return (
     <article className={`panel svc${study.featured ? " svc-featured" : ""}`}>
       <header className="panel-head">
@@ -306,8 +307,7 @@ export function History({
 
       <div className="panel certs certs-edu">
         <header className="panel-head">
-          <span className="panel-title">clearance &amp; education</span>
-          <span className="panel-tag tag-featured">TS/SCI + FSP active</span>
+          <span className="panel-title">Education</span>
         </header>
         <ul>
           {credentials.map((credential, i) => (

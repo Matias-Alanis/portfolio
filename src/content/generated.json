@@ -3,7 +3,7 @@
     "name": "Matias Alanis",
     "role": "semi-senior full-stack developer",
     "brandMark": "ma",
-    "kicker": "// Semi-Senior Full-Stack Developer · React · React Native · MERN",
+    "kicker": "// Semi-Senior Full-Stack Developer · React · React Native · TypeScript · MERN ",
     "defaultLens": "hm",
     "isAvailable": true,
     "availableLabel": "Available",
@@ -25,7 +25,7 @@
     {
       "lens": "recruiter",
       "titleLead": "Everything you need, on one screen.",
-      "lede": "Semi-Senior Full-Stack Developer with professional experience shipping web and mobile apps in React, React Native, and TypeScript. Computer Sciences student at Universidad Nacional de Río Cuarto. Previously at Vortex.",
+      "lede": "Semi-Senior Full-Stack Developer with professional experience shipping web and mobile apps in React, React Native, and TypeScript. Computer Sciences student at Universidad Nacional de Río Cuarto.",
       "metrics": [
         {
           "value": "Vortex",
@@ -512,7 +512,9 @@
         "React",
         "React Native",
         "Redux",
-        "Git"
+        "Git",
+        "Figma",
+        "LLM coding agents"
       ],
       "order": 1
     },
@@ -523,9 +525,7 @@
         "Node.js",
         "Express",
         "MongoDB",
-        "SQL",
-        "MySQL",
-        "Figma"
+        "MySQL"
       ],
       "order": 2
     },
@@ -533,13 +533,7 @@
       "name": "familiar",
       "pip": "idle",
       "quiet": true,
-      "items": [
-        "Java",
-        "Python",
-        "C",
-        "Haskell",
-        "LLM coding agents"
-      ],
+      "items": ["Java", "Python", "C", "Haskell", "SQL" ],
       "subName": "practice",
       "subItems": [
         "component architecture",
@@ -560,7 +554,7 @@
     },
     {
       "role": "Freelance English Teacher (ESL)",
-      "detail": "Río Cuarto · Feb 2021 – Jun 2024",
+      "detail": "Río Cuarto · Feb 2021 – present",
       "order": 2
     }
   ],
@@ -582,7 +576,7 @@
     },
     {
       "title": "English C2 Proficiency",
-      "detail": "advanced",
+      "detail": "fluent",
       "order": 4
     }
   ],
@@ -620,18 +614,6 @@
       "description": "Full-stack work across MongoDB, Express, React, and Node with maintainable API/UI contracts.",
       "badge": "Vortex",
       "order": 2
-    },
-    {
-      "name": "TP-Base_Datos",
-      "description": "Codo a Codo 2024 Java back-end / database practical, published for review.",
-      "codeUrl": "https://github.com/Matias-Alanis/TP-Base_Datos",
-      "order": 3
-    },
-    {
-      "name": "Certifications archive",
-      "description": "Living GitHub repo of certifications and credentials.",
-      "codeUrl": "https://github.com/Matias-Alanis/Certifications",
-      "order": 4
     }
   ],
   "snapshot": [

@@ -16,7 +16,7 @@ export const defaultContent: SiteContent = {
     role: "semi-senior full-stack developer",
     brandMark: "ma",
     kicker:
-      "// Semi-Senior Full-Stack Developer · React · React Native · MERN",
+      "// Semi-Senior Full-Stack Developer · React · React Native · TypeScript · MERN",
     defaultLens: "hm",
     isAvailable: true,
     availableLabel: "Available",
@@ -413,30 +413,32 @@ export const defaultContent: SiteContent = {
 
   stack: [
     {
-      name: "daily",
-      pip: "ok",
-      strong: true,
-      items: [
+      "name": "daily",
+      "pip": "ok",
+      "strong": true,
+      "items": [
         "TypeScript",
         "JavaScript",
         "React",
         "React Native",
         "Redux",
         "Git",
+        "Figma",
+        "LLM coding agents"
       ],
-      order: 1,
+      "order": 1
     },
     {
       name: "strong",
       pip: "warn",
-      items: ["Node.js", "Express", "MongoDB", "SQL", "MySQL", "Figma"],
+      items: ["Node.js", "Express", "MongoDB", "MySQL"],
       order: 2,
     },
     {
       name: "familiar",
       pip: "idle",
       quiet: true,
-      items: ["Java", "Python", "C", "Haskell", "LLM coding agents"],
+      items: ["Java", "Python", "C", "Haskell", "SQL" ],
       subName: "practice",
       subItems: [
         "component architecture",
@@ -458,7 +460,7 @@ export const defaultContent: SiteContent = {
     },
     {
       role: "Freelance English Teacher (ESL)",
-      detail: "Río Cuarto · Feb 2021 – Jun 2024",
+      detail: "Río Cuarto · Feb 2021 – Present",
       order: 2,
     },
   ],
@@ -481,7 +483,7 @@ export const defaultContent: SiteContent = {
     },
     {
       title: "English C2 Proficiency",
-      detail: "advanced",
+      detail: "fluent",
       order: 4,
     },
   ],
@@ -525,20 +527,7 @@ export const defaultContent: SiteContent = {
         "Full-stack work across MongoDB, Express, React, and Node with maintainable API/UI contracts.",
       badge: "Vortex",
       order: 2,
-    },
-    {
-      name: "TP-Base_Datos",
-      description:
-        "Codo a Codo 2024 Java back-end / database practical, published for review.",
-      codeUrl: "https://github.com/Matias-Alanis/TP-Base_Datos",
-      order: 3,
-    },
-    {
-      name: "Certifications archive",
-      description: "Living GitHub repo of certifications and credentials.",
-      codeUrl: "https://github.com/Matias-Alanis/Certifications",
-      order: 4,
-    },
+    }
   ],
 
   snapshot: [
