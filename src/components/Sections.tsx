@@ -24,7 +24,6 @@ export function CaseStudyCard({
 }) {
   const details = study.hmDetails;
   const tag =  study.tagHm;
-  console.log("featured", study.featured)
 
   return (
     <article className={`panel svc${study.featured ? " svc-featured" : ""}`}>

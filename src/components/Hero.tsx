@@ -7,7 +7,6 @@ export function Hero({
   hero: LensHero;
   settings: SiteSettings;
 }) {
-  console.log(hero);
   return (
     <section className="hero-q" id="s-hero">
       <p className="kicker">{settings.kicker}</p>
@@ -23,18 +22,6 @@ export function Hero({
       </h1>
 
       <p className="q-hero-lede">{hero.lede}</p>
-
-      {/* <div className="hero-metrics" aria-label="At a glance">
-        {hero.metrics.map((metric, i) => (
-          <div key={i}>
-            <span className={`m-val${metric.small ? " m-val--sm" : ""}`}>
-              {metric.value}
-              {metric.unit ? <i>{metric.unit}</i> : null}
-            </span>
-            <span className="m-lab">{metric.label}</span>
-          </div>
-        ))}
-      </div> */}
 
       <nav className="agenda" aria-label="On this page">
         <ol>
