@@ -414,7 +414,7 @@ export const defaultContent: SiteContent = {
       order: 2,
     },
     {
-      title: "English Teacher programme",
+      title: "English Teacher training programme",
       detail: "UNRC · 2012 – 2015 / 2017 – 2021",
       order: 3,
     },
@@ -507,7 +507,7 @@ export const defaultContent: SiteContent = {
       order: 7,
     },
     {
-      label: "Résumé",
+      label: "Resume",
       value: "Download PDF ↓",
       href: "#s-contact",
       isResume: true,

@@ -30,7 +30,7 @@
 {"_id":"history-freelance-english-teacher-esl-2","_type":"historyItem","role":"Freelance English Teacher (ESL)","detail":"Río Cuarto · Feb 2021 – Jun 2024","order":2}
 {"_id":"cred-computer-sciences","_type":"credential","title":"Computer Sciences","detail":"Universidad Nacional de Río Cuarto · 2022 – present","order":1}
 {"_id":"cred-vortex-akademi-full-stack-mern","_type":"credential","title":"Vortex Akademi — Full-Stack MERN","detail":"Vortex · Jun – Sep 2024","order":2}
-{"_id":"cred-english-teacher-programme","_type":"credential","title":"English Teacher programme","detail":"UNRC · 2012 – 2015 / 2017 – 2021","order":3}
+{"_id":"cred-english-teacher-programme","_type":"credential","title":"English Teacher training programme","detail":"UNRC · 2012 – 2015 / 2017 – 2021","order":3}
 {"_id":"cred-english-c2-proficiency","_type":"credential","title":"English C2 Proficiency","detail":"advanced","order":4}
 {"_id":"repo-certifications","_type":"repo","name":"Certifications","description":"Public collection of certifications and titles as I earn them.","codeUrl":"https://github.com/Matias-Alanis/Certifications","order":1}
 {"_id":"repo-tp-base-datos","_type":"repo","name":"TP-Base_Datos","description":"Codo a Codo 2024 Java back-end practical — database-focused course deliverable.","codeUrl":"https://github.com/Matias-Alanis/TP-Base_Datos","order":2}

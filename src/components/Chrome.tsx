@@ -40,7 +40,7 @@ export function TopBar({ settings }: { settings: SiteSettings }) {
           ? { target: "_blank", rel: "noreferrer" }
           : {})}
       >
-        résumé.pdf ↓
+        resume.pdf ↓
       </a>
     </header>
   );
