@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   // Relative asset paths keep the build portable across GitHub Pages and the custom domain.
-  base: "",
+  base: "/portfolio/",
   plugins: [react()],
   server: {
     open: true,
