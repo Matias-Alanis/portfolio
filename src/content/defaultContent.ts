@@ -84,33 +84,6 @@ export const defaultContent: SiteContent = {
         },
       ],
     },
-    {
-      lens: "engineer",
-      titleLead: "Constraints first.",
-      titleHighlight: "Then what I did about them",
-      titleTail: ".",
-      lede: "Reusable UI in React and React Native, Redux for predictable state, Express REST APIs, and MongoDB/SQL where the data model demands it — shipped in Agile teams with Figma as the design source of truth.",
-      metrics: [
-        { value: "React", label: "component systems", small: true },
-        { value: "Redux", label: "app state", small: true },
-        { value: "Node", label: "REST APIs", small: true },
-        { value: "Mongo", label: "document data", small: true },
-      ],
-      agenda: [
-        {
-          num: "01",
-          question: "What's the hardest thing you've built?",
-          target: "owned",
-        },
-        {
-          num: "02",
-          question: "What do you build unsupervised?",
-          target: "customer",
-        },
-        { num: "03", question: "What can I actually read?", target: "code" },
-        { num: "04", question: "What do you actually use?", target: "stack" },
-      ],
-    },
   ],
 
   sections: [
@@ -135,13 +108,6 @@ export const defaultContent: SiteContent = {
           question: "What have you owned?",
           answer:
             "Frontend and mobile surfaces at Vortex — reusable components, Redux state, and the handoff into MERN backends.",
-        },
-        engineer: {
-          order: 2,
-          num: "01",
-          question: "What's the hardest thing you've built?",
-          answer:
-            "Cross-platform React Native UI that stays consistent with the web stack while sharing patterns, not brittle copy-paste.",
         },
       },
     },
@@ -172,25 +138,11 @@ export const defaultContent: SiteContent = {
           answer:
             "Yes — production features at Vortex for real users, plus academic and personal projects you can inspect on GitHub.",
         },
-        engineer: {
-          order: 3,
-          num: "02",
-          question: "What do you build unsupervised?",
-          answer:
-            "Course and side projects end to end: data models, Express APIs, and the UI that consumes them.",
-        },
       },
     },
     {
       key: "code",
       lenses: {
-        engineer: {
-          order: 4,
-          num: "03",
-          question: "What can I actually read?",
-          answer:
-            "Vortex work is private. Public repos and certifications live on GitHub.",
-        },
       },
     },
     {
@@ -209,13 +161,6 @@ export const defaultContent: SiteContent = {
           answer:
             "Grouped by how often I reach for it. No percentages, because they don't mean anything.",
         },
-        engineer: {
-          order: 5,
-          num: "04",
-          question: "What do you actually use?",
-          answer:
-            "Grouped by how often I reach for it. No percentages, because they don't mean anything.",
-        },
       },
     },
     {
@@ -223,7 +168,6 @@ export const defaultContent: SiteContent = {
       lenses: {
         recruiter: { order: 5, num: "04", question: "Where have they worked?" },
         hm: { order: 7, num: "06", question: "Where have you been?" },
-        engineer: { order: 6, num: "05", question: "Where have you been?" },
       },
     },
     {
@@ -240,13 +184,6 @@ export const defaultContent: SiteContent = {
           num: "07",
           question: "What's next?",
           answer: "Happy to walk through any of the above in detail.",
-        },
-        engineer: {
-          order: 7,
-          num: "06",
-          question: "What's next?",
-          answer:
-            "Ask me about React Native + Redux patterns, or how I structure a MERN feature end to end.",
         },
       },
     },
