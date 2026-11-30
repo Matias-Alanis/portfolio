@@ -286,4 +286,3 @@ writeFileSync(
   JSON.stringify(generated, null, 2) + "\n",
 );
 
-console.log("Wrote", lines.length, "seed docs and generated.json");
