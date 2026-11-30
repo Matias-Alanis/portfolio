@@ -239,7 +239,7 @@
           "order": 5,
           "num": "04",
           "question": "Can you ship for a real customer?",
-          "answer": "Yes — production features at Vortex for real users, plus academic and personal projects you can inspect on GitHub."
+          "answer": "Yes — production features at Vortex for real users, this is internal work, but you can inspect other academic and personal projects on GitHub."
         },
         "engineer": {
           "order": 3,

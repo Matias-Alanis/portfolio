@@ -22,10 +22,6 @@ function SiteBody({ content }: { content: SiteContent }) {
   const { lens } = useLens();
   const { settings } = content;
 
-  console.log("content", content);
-  console.log("lens", lens);
-  console.log("settings", settings);
-
   const hero =
     content.heroes.find((h) => h.lens === lens) ?? content.heroes[0];
 

@@ -1,11 +1,10 @@
-export type LensKey = "recruiter" | "hm" | "engineer";
+export type LensKey = "recruiter" | "hm" ;
 
-export const LENS_KEYS: LensKey[] = ["recruiter", "hm", "engineer"];
+export const LENS_KEYS: LensKey[] = ["recruiter", "hm" ];
 
 export const LENS_LABELS: Record<LensKey, string> = {
   recruiter: "Recruiter",
   hm: "Hiring manager",
-  engineer: "Engineer",
 };
 
 /** Section identifiers. Order and visibility are driven per lens by `SectionCopy`. */
