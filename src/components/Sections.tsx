@@ -18,13 +18,13 @@ import { RichText } from "./RichText";
 
 export function CaseStudyCard({
   study,
-  lens,
 }: {
   study: CaseStudy;
   lens: LensKey;
 }) {
-  const details = lens === "engineer" ? study.engineerDetails : study.hmDetails;
-  const tag = lens === "engineer" ? study.tagEngineer : study.tagHm;
+  const details = study.hmDetails;
+  const tag =  study.tagHm;
+  console.log("featured", study.featured)
 
   return (
     <article className={`panel svc${study.featured ? " svc-featured" : ""}`}>
@@ -306,8 +306,7 @@ export function History({
 
       <div className="panel certs certs-edu">
         <header className="panel-head">
-          <span className="panel-title">clearance &amp; education</span>
-          <span className="panel-tag tag-featured">TS/SCI + FSP active</span>
+          <span className="panel-title">Education</span>
         </header>
         <ul>
           {credentials.map((credential, i) => (

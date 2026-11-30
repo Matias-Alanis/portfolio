@@ -161,7 +161,7 @@ const siteSettings = defineType({
   title: "Site settings",
   type: "document",
   fields: [
-    defineField({ name: "name", type: "string", initialValue: "Brady Haden" }),
+    defineField({ name: "name", type: "string", initialValue: "Matias Alanis" }),
     defineField({
       name: "role",
       type: "string",
@@ -171,7 +171,7 @@ const siteSettings = defineType({
       name: "brandMark",
       type: "string",
       description: "Two letters for the logo tile.",
-      initialValue: "bh",
+      initialValue: "ma",
     }),
     defineField({
       name: "kicker",

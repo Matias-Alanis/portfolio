@@ -12,31 +12,31 @@ import type { SiteContent } from "../types";
  */
 export const defaultContent: SiteContent = {
   settings: {
-    name: "Brady Haden",
-    role: "senior software engineer · microsoft",
-    brandMark: "bh",
+    name: "Matias Alanis",
+    role: "semi-senior full-stack developer",
+    brandMark: "ma",
     kicker:
-      "// Senior Software Engineer · Microsoft Azure · Active TS/SCI + Full Scope Poly",
+      "// Semi-Senior Full-Stack Developer · React · React Native · TypeScript · MERN",
     defaultLens: "hm",
     isAvailable: true,
     availableLabel: "Available",
-    availability: "open to senior cloud & distributed systems roles",
+    availability: "open to semi-senior software engineering roles",
     unavailableLabel: "Not looking",
     unavailableDetail:
       "happy where I am, but glad to hear about exceptional roles",
-    clearance: "TS/SCI + Full Scope Poly · active",
-    location: "US · Remote",
+    location: "Argentina · Río Cuarto · Remote",
     pullQuote:
-      "Make the architecture clear enough that someone else can own it.",
+      "Ship clear interfaces, reusable components, and code teammates can own.",
     keywordsLabel: "All technologies",
     keywords:
-      "C# · .NET · ASP.NET · Azure · Azure Government · TypeScript · JavaScript · React · Next.js · Node · Docker · Kubernetes · Linux · PostgreSQL · MySQL · SQL · Python · Java · Spring · PowerShell · Bash · Terraform · CI/CD · GitHub Actions · REST API design · Distributed systems · Microservices · Observability · Grafana · AWS · MongoDB · Elasticsearch · Sanity · Zod · Git",
+      "JavaScript · TypeScript · React · React Native · Redux · Node.js · Express · MongoDB · SQL · MySQL · MERN · Git · Figma · REST APIs · Agile · C · Java · Python · Haskell · LLM coding agents",
     footerStatus: "all systems operational",
-    footerNote: "Brady Haden · 2026",
-    metaTitle: "Brady Haden · Senior Software Engineer",
+    footerNote: "Matias Alanis · 2026",
+    metaTitle: "Matias Alanis · Semi-Senior Full-Stack Developer",
     metaDescription:
-      "Brady Haden is a Senior Software Engineer at Microsoft building mission-critical distributed cloud systems, including Azure's air-gapped clouds. Active TS/SCI with Full Scope Polygraph.",
-    resumeUrl: "",
+      "Matias Alanis is a Semi-Senior Full-Stack Developer building web and mobile apps with React, React Native, TypeScript, and the MERN stack. Computer Sciences student at UNRC · Río Cuarto, Argentina.",
+    resumeUrl:
+      "https://cdn.sanity.io/files/rmbu3p1i/production/bcb97aea105cb4092cf7daf9b0bca7b3942bf3d6.pdf",
     resumeLabel: "Updated 2026",
   },
 
@@ -44,12 +44,12 @@ export const defaultContent: SiteContent = {
     {
       lens: "recruiter",
       titleLead: "Everything you need, on one screen.",
-      lede: "Senior Software Engineer at Microsoft, five years, currently on Azure's managed database platform. Active TS/SCI with Full Scope Polygraph. U.S. Air Force veteran.",
+      lede: "Semi-Senior Full-Stack Developer with professional experience shipping web and mobile apps in React, React Native, and TypeScript. Computer Sciences student at Universidad Nacional de Río Cuarto.",
       metrics: [
-        { value: "5", unit: "+ yrs", label: "software engineering" },
-        { value: "Microsoft", label: "current employer", small: true },
-        { value: "TS/SCI + FSP", label: "active clearance", small: true },
-        { value: "Available", label: "US · remote", small: true },
+        { value: "Vortex", label: "semi-senior front-end", small: true },
+        { value: "MERN", label: "full-stack focus", small: true },
+        { value: "RN", label: "mobile apps", small: true },
+        { value: "AR", label: "remote-ready", small: true },
       ],
       agenda: [
         { num: "01", question: "Who is this?", target: "snapshot" },
@@ -62,12 +62,12 @@ export const defaultContent: SiteContent = {
       lens: "hm",
       titleLead: "These are the questions I'd want answered.",
       titleHighlight: "Here are my answers.",
-      lede: "Five years at Microsoft owning control planes, fleet automation, and migration tooling for federal and enterprise customers, and mentoring the engineers who now run them.",
+      lede: "I build production web and mobile interfaces with React and React Native, wire them to Node/Express APIs and MongoDB, and keep the UI maintainable through reusable components and clear state management.",
       metrics: [
-        { value: "40k", unit: "+", label: "servers patched monthly" },
-        { value: "99.98", unit: "%", label: "upgrade success rate" },
-        { value: "$4", unit: "M", label: "MRR from a system I led" },
-        { value: "5", label: "engineers mentored" },
+        { value: "RN", label: "React Native apps", small: true },
+        { value: "TS", label: "typed frontends", small: true },
+        { value: "MERN", label: "full-stack delivery", small: true },
+        { value: "Agile", label: "team delivery", small: true },
       ],
       agenda: [
         { num: "01", question: "What have you owned?", target: "owned" },
@@ -89,12 +89,12 @@ export const defaultContent: SiteContent = {
       titleLead: "Constraints first.",
       titleHighlight: "Then what I did about them",
       titleTail: ".",
-      lede: "Azure's managed Postgres/MySQL platform: upgrade orchestration across 40k+ Linux VMs a month, a control plane that has to work with no outbound network, and migration tooling for thousands of live customer workloads.",
+      lede: "Reusable UI in React and React Native, Redux for predictable state, Express REST APIs, and MongoDB/SQL where the data model demands it — shipped in Agile teams with Figma as the design source of truth.",
       metrics: [
-        { value: "40k", unit: "+", label: "Linux VMs per rollout" },
-        { value: "99.98", unit: "%", label: "upgrade success rate" },
-        { value: "~0", unit: "s", label: "incident triage latency" },
-        { value: "4", unit: "+", label: "services modernized" },
+        { value: "React", label: "component systems", small: true },
+        { value: "Redux", label: "app state", small: true },
+        { value: "Node", label: "REST APIs", small: true },
+        { value: "Mongo", label: "document data", small: true },
       ],
       agenda: [
         {
@@ -134,14 +134,14 @@ export const defaultContent: SiteContent = {
           num: "01",
           question: "What have you owned?",
           answer:
-            "Three systems, end to end: the design, the rollout, the on-call, and the engineers who took them over afterward.",
+            "Frontend and mobile surfaces at Vortex — reusable components, Redux state, and the handoff into MERN backends.",
         },
         engineer: {
           order: 2,
           num: "01",
           question: "What's the hardest thing you've built?",
           answer:
-            "The control plane, because the constraints removed every normal escape hatch.",
+            "Cross-platform React Native UI that stays consistent with the web stack while sharing patterns, not brittle copy-paste.",
         },
       },
     },
@@ -152,7 +152,7 @@ export const defaultContent: SiteContent = {
           order: 3,
           num: "02",
           question: "What changed because you were there?",
-          answer: "Measured before and after, not adjectives.",
+          answer: "More reusable UI, clearer state, fewer one-off screens.",
         },
       },
     },
@@ -170,14 +170,14 @@ export const defaultContent: SiteContent = {
           num: "04",
           question: "Can you ship for a real customer?",
           answer:
-            "I built a paid production platform and then **made myself unnecessary.**",
+            "Yes — production features at Vortex for real users, plus academic and personal projects you can inspect on GitHub.",
         },
         engineer: {
           order: 3,
           num: "02",
           question: "What do you build unsupervised?",
           answer:
-            "A CMS-driven booking platform where every behaviour is data, not code, so the client never has to call me.",
+            "Course and side projects end to end: data models, Express APIs, and the UI that consumes them.",
         },
       },
     },
@@ -188,7 +188,8 @@ export const defaultContent: SiteContent = {
           order: 4,
           num: "03",
           question: "What can I actually read?",
-          answer: "The Microsoft work is internal. This is what's public.",
+          answer:
+            "Vortex work is private. Public repos and certifications live on GitHub.",
         },
       },
     },
@@ -244,7 +245,8 @@ export const defaultContent: SiteContent = {
           order: 7,
           num: "06",
           question: "What's next?",
-          answer: "Ask me about the air-gap constraints. That's the fun one.",
+          answer:
+            "Ask me about React Native + Redux patterns, or how I structure a MERN feature end to end.",
         },
       },
     },
@@ -252,144 +254,105 @@ export const defaultContent: SiteContent = {
 
   caseStudies: [
     {
-      id: "cds-control-plane",
-      slug: "cds-control-plane",
-      title: "Cross-Domain Solution Control Plane",
-      lede: "The control plane API behind a new cross-domain solution running in Azure's air-gapped clouds.",
-      tagHm: "$4M MRR",
-      tagEngineer: "no outbound network",
+      id: "vortex-frontend-mobile",
+      slug: "vortex-frontend-mobile",
+      title: "Vortex — Frontend & Mobile Delivery",
+      lede: "Semi-senior front-end work on production web and React Native surfaces: reusable UI, Redux state, and TypeScript throughout.",
+      tagHm: "production · Vortex",
+      tagEngineer: "React Native + Redux",
       hmDetails: [
         {
           label: "problem",
-          body: "Air-gapped clouds invalidate most of what a control plane normally leans on. No external dependencies, no shortcuts, and a very high bar for correctness.",
+          body: "Product surfaces needed consistent UI across web and mobile while the team moved fast in Agile sprints.",
         },
         {
           label: "what i owned",
-          body: "Design and development end to end, from resource model through rollout. The service now drives **$4M in monthly recurring revenue**.",
+          body: "Built and maintained **reusable UI components**, wired application state with **Redux**, and delivered features in **JavaScript/TypeScript** against visual libraries and Figma specs.",
         },
       ],
       engineerDetails: [
         {
           label: "constraint",
-          body: "No outbound network. No reachable identity provider, no public package feeds, no telemetry egress, and no hotfix on the normal cadence. Every dependency resolved and vendored before the seal.",
+          body: "Shared product behaviour across React and React Native without freezing velocity or inventing a second design system.",
         },
         {
           label: "approach",
-          body: "Designed the resource model and API surface first, then worked backward to what could actually be satisfied inside the boundary. Deploy and rollback had to be provable offline, so correctness moved left into schema and contract validation.",
+          body: "Component-first UI, Redux for predictable state, typed interfaces where it mattered, and tight collaboration with design via Figma.",
         },
       ],
-      chips: ["C#", ".NET", "Azure air-gapped", "API design"],
+      chips: ["React", "React Native", "TypeScript", "Redux", "Figma", "Agile"],
       links: [],
-      internalLabel: "internal · Microsoft",
+      internalLabel: "internal · Vortex",
       featured: true,
       section: "owned",
       order: 1,
     },
     {
-      id: "fleet-os-upgrades",
-      slug: "fleet-os-upgrades",
-      title: "Fleet OS Upgrade Automation",
-      lede: "Linux patching across tens of thousands of production servers.",
-      tagHm: "99.98% success",
-      tagEngineer: "99.98% success",
+      id: "mern-fullstack-features",
+      slug: "mern-fullstack-features",
+      title: "MERN Full-Stack Feature Work",
+      lede: "End-to-end features across MongoDB, Express, React, and Node — scalable structure, maintainable APIs, and UI that consumes them cleanly.",
+      tagHm: "full-stack ownership",
+      tagEngineer: "MERN + REST",
       hmDetails: [
         {
           label: "problem",
-          body: "Every server is somebody's running database. Patching happens monthly and must never become a customer-visible event.",
+          body: "Features needed more than a pretty screen: data models, API contracts, and a frontend that stayed maintainable as the product grew.",
         },
         {
           label: "what i owned",
-          body: "The tooling and the rollout. **40k+ servers monthly** at a sustained **99.98% success rate**.",
+          body: "Contributed across the **MERN stack** — REST endpoints on Express/Node, MongoDB data, and React clients that stayed aligned with the API.",
         },
       ],
       engineerDetails: [
         {
           label: "constraint",
-          body: "Monthly patch cycle across 40k+ Linux VMs, each hosting a live customer database. A reboot is a customer-visible availability event.",
+          body: "Keep frontend and backend contracts honest so UI work does not silently diverge from the API.",
         },
         {
           label: "approach",
-          body: "Moved upgrade execution into containers so one rollout fans out across the fleet, then split the modes: security-only and allow-listed package sets apply without a reboot. Failure handling is per-node so a bad host doesn't stall the wave.",
+          body: "REST-first features, document/SQL data where appropriate, and component boundaries that mirror domain concepts instead of page mockups alone.",
         },
       ],
-      chips: ["C#", "Linux", "Docker"],
+      chips: ["MongoDB", "Express", "React", "Node.js", "REST", "SQL"],
       links: [],
-      internalLabel: "internal",
+      internalLabel: "internal · Vortex",
       featured: false,
       section: "owned",
       order: 2,
     },
     {
-      id: "workflow-observability",
-      slug: "workflow-observability",
-      title: "Production Workflow Observability",
-      lede: "A secure, read-only window into what production workflows actually did.",
-      tagHm: "15 min → real time",
-      tagEngineer: "15 min → real time",
+      id: "codo-a-codo-db",
+      slug: "codo-a-codo-db",
+      title: "Codo a Codo — Java Backend DB Project",
+      lede: "Course deliverable for Programa Codo a Codo 2024: a practical database-backed backend exercise published on GitHub.",
+      tagHm: "academic · public",
+      tagEngineer: "Java backend · 2024",
       hmDetails: [
         {
           label: "problem",
-          body: "On-call investigations opened with a ~15 minute wait just to see workflow state.",
-        },
-        {
-          label: "what i owned",
-          body: "Built it for my team; a sister team adopted it without me driving it. Triage latency dropped to **real time**.",
-        },
-      ],
-      engineerDetails: [
-        {
-          label: "constraint",
-          body: "Engineers needed production workflow state mid-incident, but the data is sensitive and the tool could not become a write path or a new blast radius.",
-        },
-        {
-          label: "approach",
-          body: "Read-only by construction, scoped access, surfaced live instead of through the batch query path that cost ~15 minutes per lookup.",
-        },
-      ],
-      chips: ["C#", "React", "TypeScript"],
-      links: [],
-      internalLabel: "internal",
-      featured: false,
-      section: "owned",
-      order: 3,
-    },
-    {
-      id: "modern-alchemy",
-      slug: "modern-alchemy-site",
-      title: "Modern Alchemy Tattoo Co.",
-      lede: "Public site, booking platform, and self-service CMS for a tattoo studio in North East, MD.",
-      tagHm: "paid client work · 2025 · live",
-      tagEngineer: "paid client work · 2025 · live",
-      hmDetails: [
-        {
-          label: "problem",
-          body: "The studio's content changes constantly: artists, portfolios, booking availability, announcements. Any design that routed those edits through me would have gone stale within a month.",
+          body: "Need a concrete backend/database deliverable that demonstrates course competencies beyond frontend UI work.",
         },
         {
           label: "result",
-          body: "Owner and artists edit every page, image, and form field themselves through an embedded Sanity Studio and a role-scoped staff portal. **Shipped 2025, still running, zero maintenance requests.**",
+          body: "Shipped the **TP-Base_Datos** repository as the graded practical for the Java back-end track — inspectable on GitHub.",
         },
       ],
       engineerDetails: [
         {
           label: "design",
-          body: "Next.js App Router, server components reading from Sanity. Every page is a CMS document with an `isActive` flag, so the owner can pull a page without a deploy.",
+          body: "Structured as a course practical focused on persistence and back-end fundamentals rather than a marketing site.",
         },
         {
-          label: "auth",
-          body: "NextAuth with Google as sole provider; the session is enriched from the artist record so routes authorize against Owner/Resident/Guest roles rather than a static allowlist.",
-        },
-        {
-          label: "forms",
-          body: "Booking schemas generated per artist with Zod: available days, budget options, required fields all come from that artist's CMS record. Three booking modes per artist: native form, embedded third-party widget, or external redirect. Images upload straight to Sanity; the admin view subscribes to a Sanity listener so bookings appear without a refresh.",
+          label: "delivery",
+          body: "Public repo for review: github.com/Matias-Alanis/TP-Base_Datos.",
         },
       ],
-      chips: ["Next.js", "TypeScript", "Sanity", "NextAuth", "Zod", "Vercel"],
+      chips: ["Java", "SQL", "Backend"],
       links: [
-        { label: "live ↗", url: "https://www.modernalchemytattoo.com/" },
         {
           label: "code ↗",
-          url: "https://github.com/bhaden94/modern-alchemy-site",
+          url: "https://github.com/Matias-Alanis/TP-Base_Datos",
         },
       ],
       featured: true,
@@ -400,118 +363,90 @@ export const defaultContent: SiteContent = {
 
   deltas: [
     {
-      label: "Incident triage latency",
-      before: "~15 min",
-      after: "real time",
+      label: "UI reuse",
+      before: "one-off screens",
+      after: "shared component patterns",
       order: 1,
     },
     {
-      label: "New-engineer ramp",
-      before: "2 sprints",
-      after: "1 sprint",
+      label: "Application state",
+      before: "ad-hoc props",
+      after: "Redux-managed flows",
       order: 2,
     },
     {
-      label: "Resource-type onboarding",
-      before: "~2 months",
-      after: "~2 weeks",
+      label: "Delivery cadence",
+      before: "unstructured handoffs",
+      after: "Agile sprint delivery",
       order: 3,
     },
     {
-      label: "Feature planning cycle",
-      before: "4 hrs",
-      after: "20 min",
+      label: "Stakeholder communication",
+      before: "code-only explanations",
+      after: "clear bilingual walkthroughs",
       order: 4,
-    },
-    {
-      label: "Cross-domain control plane",
-      before: "did not exist",
-      after: "$4M MRR",
-      order: 5,
-    },
-    {
-      label: "MySQL business-critical tier",
-      before: "did not exist",
-      after: "4k instances · $2M MRR",
-      order: 6,
-    },
-    {
-      label: "Upstream OSS security fix",
-      before: "open vulnerability",
-      after: "900k+ weekly users protected",
-      order: 7,
     },
   ],
 
   leadership: [
     {
-      title: "Mentorship",
-      body: "Technical mentor to **5 engineers**: 3 formal weekly 1:1s, 2 informal cross-org. Structured onboarding cut new-engineer ramp time in half.",
+      title: "Collaborative delivery",
+      body: "Worked inside **Agile** teams at Vortex — planning, shipping, and iterating on production frontends with designers and other engineers.",
       order: 1,
     },
     {
-      title: "Growing owners, not dependents",
-      body: "Architected configuration modernization across **4+ services**, defined the target design, and mentored engineers through implementation. A junior engineer on that work now leads live-site debugging for the system.",
+      title: "Teaching → clarity",
+      body: "Years as an **ESL teacher** trained how I explain tradeoffs: structured lessons, active listening, and making complex topics reachable for non-experts.",
       order: 2,
     },
     {
-      title: "Leverage beyond my team",
-      body: "Pilot adopter with a central platform team for onboarding new resource types, cutting onboarding from ~2 months to **~2 weeks** for every team that followed.",
+      title: "Raising maintainability",
+      body: "Pushed for **reusable components** and predictable Redux state so the next engineer is not stuck reverse-engineering a screen.",
       order: 3,
     },
     {
-      title: "Raising the floor",
-      body: "Coached an engineer through landing a security fix in an upstream open-source API generator, later mirrored into internal feeds, protecting **900k+ weekly downstream users**.",
+      title: "Continuous learning",
+      body: "Computer Sciences at **UNRC** plus Vortex Akademi — foundations in algorithms and systems, then industry-focused MERN and soft skills.",
       order: 4,
     },
   ],
 
   stack: [
     {
-      name: "daily",
-      pip: "ok",
-      strong: true,
-      items: ["C#", ".NET", "Azure", "TypeScript", "React", "Docker"],
-      order: 1,
+      "name": "daily",
+      "pip": "ok",
+      "strong": true,
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "React Native",
+        "Redux",
+        "Git",
+        "Figma",
+        "LLM coding agents"
+      ],
+      "order": 1
     },
     {
       name: "strong",
       pip: "warn",
-      items: [
-        "PostgreSQL",
-        "MySQL",
-        "Linux",
-        "Python",
-        "Java",
-        "PowerShell",
-        "SQL",
-      ],
+      items: ["Node.js", "Express", "MongoDB", "MySQL"],
       order: 2,
     },
     {
       name: "familiar",
       pip: "idle",
       quiet: true,
-      items: [
-        "Next.js",
-        "Node",
-        "AWS",
-        "MongoDB",
-        "Kubernetes",
-        "Terraform",
-        "Grafana",
-        "Elasticsearch",
-      ],
+      items: ["Java", "Python", "C", "Haskell", "SQL" ],
       subName: "practice",
       subItems: [
-        "distributed systems",
-        "cloud architecture",
-        "air-gapped cloud",
-        "API design",
-        "CI/CD & IaC",
-        "security & compliance",
-        "observability",
-        "technical mentorship",
+        "component architecture",
+        "MERN stack",
+        "mobile development",
+        "REST API design",
+        "Agile delivery",
+        "requirements analysis",
       ],
       order: 3,
     },
@@ -519,159 +454,119 @@ export const defaultContent: SiteContent = {
 
   history: [
     {
-      role: "Senior Software Engineer",
-      detail: "Microsoft · Azure · Mar 2021 – Present",
+      role: "Semi-Senior Front-End Developer",
+      detail: "Vortex · Oct 2024 – Oct 2026",
       order: 1,
     },
     {
-      role: "Cloud Engineer",
-      detail: "John Deere · Jan – Mar 2021",
+      role: "Freelance English Teacher (ESL)",
+      detail: "Río Cuarto · Feb 2021 – Present",
       order: 2,
-    },
-    {
-      role: "Full-Stack Software Engineer",
-      detail: "LevelUP Code Works · Sep – Dec 2020",
-      order: 3,
-    },
-    {
-      role: "Data Analyst",
-      detail: "U.S. Air Force · Aug 2014 – Mar 2021",
-      order: 4,
     },
   ],
 
   credentials: [
     {
-      title: "Active TS/SCI with Full Scope Polygraph",
-      detail: "current",
+      title: "Computer Sciences",
+      detail: "Universidad Nacional de Río Cuarto · 2022 – present",
       order: 1,
     },
     {
-      title: "B.S. Information & Computer Science",
-      detail: "Park University",
+      title: "Vortex Akademi — Full-Stack MERN",
+      detail: "Vortex · Jun – Sep 2024",
       order: 2,
     },
-    { title: "A.A.S. Intelligence Studies", detail: "CCAF", order: 3 },
-    { title: "A.A.S. Aviation Maintenance", detail: "CCAF", order: 4 },
-    { title: "Full-Stack Software Engineering", detail: "Galvanize", order: 5 },
+    {
+      title: "English Teacher programme",
+      detail: "UNRC · 2012 – 2015 / 2017 – 2021",
+      order: 3,
+    },
+    {
+      title: "English C2 Proficiency",
+      detail: "fluent",
+      order: 4,
+    },
   ],
 
   repos: [
     {
-      name: "modern-alchemy-site",
+      name: "Certifications",
       description:
-        "Next.js + Sanity. Per-artist Zod form generation, role-scoped NextAuth, live booking listeners.",
-      codeUrl: "https://github.com/bhaden94/modern-alchemy-site",
-      liveUrl: "https://www.modernalchemytattoo.com/",
-      liveLabel: "live ↗",
+        "Public collection of certifications and titles as I earn them.",
+      codeUrl: "https://github.com/Matias-Alanis/Certifications",
       order: 1,
     },
     {
-      name: "va-calculator",
+      name: "TP-Base_Datos",
       description:
-        "Second-tier VA entitlement math, county-indexed. Next.js server rendering, no backend.",
-      codeUrl: "https://github.com/bhaden94/va-calculator",
-      liveUrl: "https://va-calculator.com",
-      liveLabel: "live ↗",
+        "Codo a Codo 2024 Java back-end practical — database-focused course deliverable.",
+      codeUrl: "https://github.com/Matias-Alanis/TP-Base_Datos",
       order: 2,
     },
     {
-      name: "Covid-19-Tracker-V2",
-      description:
-        "Multi-threaded Java/Spring ingestion into MongoDB, React front end, CI static analysis.",
-      codeUrl: "https://github.com/bhaden94/Covid-19-Tracker-V2",
-      liveUrl: "https://covid-19-tracker-v2-fe.vercel.app/",
+      name: "Matias-Alanis.github.io",
+      description: "Personal GitHub Pages site.",
+      codeUrl: "https://github.com/Matias-Alanis/Matias-Alanis.github.io",
+      liveUrl: "https://matias-alanis.github.io/",
       liveLabel: "live ↗",
       order: 3,
-    },
-    {
-      name: "LokiDiscordChatbot",
-      description:
-        "Transcript sanitizing pipeline into a GPT-2 fine-tune on Hugging Face.",
-      codeUrl: "https://github.com/bhaden94/LokiDiscordChatbot",
-      liveUrl: "https://huggingface.co/bhaden94/LokiDiscordBot-medium",
-      liveLabel: "model ↗",
-      order: 4,
-    },
-    {
-      name: "spacex-app",
-      description:
-        "Custom vertical-timeline pagination and responsive sidebar, built from scratch.",
-      codeUrl: "https://github.com/bhaden94/spacex-app",
-      liveUrl: "https://bhaden94.github.io/spacex-app/",
-      liveLabel: "live ↗",
-      order: 5,
     },
   ],
 
   shipped: [
     {
-      name: "Cross-Domain Solution Control Plane",
+      name: "Vortex product UI & mobile",
       description:
-        "Led the control plane API for a new secure-cloud offering. Drives $4M monthly recurring revenue.",
-      badge: "Microsoft",
+        "Production React / React Native features, reusable components, and Redux state for real users.",
+      badge: "Vortex",
       order: 1,
     },
     {
-      name: "Fleet OS Upgrade Automation",
+      name: "MERN feature delivery",
       description:
-        "Automated Linux patching across 40,000+ production servers monthly at a 99.98% success rate.",
-      badge: "Microsoft",
+        "Full-stack work across MongoDB, Express, React, and Node with maintainable API/UI contracts.",
+      badge: "Vortex",
       order: 2,
-    },
-    {
-      name: "MySQL Business Critical Tier",
-      description:
-        "Backend and UX for a premium database tier: 4,000 new paid instances, $2M MRR.",
-      badge: "Microsoft",
-      order: 3,
-    },
-    {
-      name: "Modern Alchemy Tattoo Co.",
-      description:
-        "Paid client project, 2025. Full site and booking platform the owner maintains herself.",
-      url: "https://www.modernalchemytattoo.com/",
-      codeUrl: "https://github.com/bhaden94/modern-alchemy-site",
-      order: 4,
-    },
+    }
   ],
 
   snapshot: [
     {
       label: "Current title",
-      value: "Senior Software Engineer, Microsoft (Azure), since Mar 2021",
+      value:
+        "Semi-Senior Full-Stack Developer · Computer Sciences student (UNRC)",
       order: 1,
     },
     {
-      label: "Years experience",
-      value: "5+ in software engineering; 7 prior in the U.S. Air Force",
+      label: "Recent role",
+      value: "Semi-Senior Front-End Developer, Vortex (Oct 2024 – Oct 2026)",
       order: 2,
     },
     {
-      label: "Clearance",
-      value: "Active TS/SCI with Full Scope Polygraph",
+      label: "Focus",
+      value: "React, React Native, TypeScript, MERN, reusable UI",
       highlight: true,
       order: 3,
     },
     {
       label: "Location",
-      value: "United States · open to remote",
+      value: "Río Cuarto, Córdoba, Argentina · open to remote",
       order: 4,
     },
     {
       label: "Core skills",
       value:
-        "C#, .NET, Azure, TypeScript, React, Docker, PostgreSQL, MySQL, Linux, Python, Kubernetes, CI/CD, Terraform, distributed systems, API design, observability",
+        "JavaScript, TypeScript, React, React Native, Redux, Node.js, Express, MongoDB, SQL, MySQL, Git, Figma, Agile",
       order: 5,
     },
     {
       label: "Looking for",
-      value: "Senior cloud, platform, or distributed systems roles",
+      value: "Semi-senior software engineering roles (web / mobile / full-stack)",
       order: 6,
     },
     {
       label: "Education",
-      value: "B.S. Information & Computer Science, Park University",
+      value: "Computer Sciences, Universidad Nacional de Río Cuarto",
       order: 7,
     },
     {
@@ -696,24 +591,24 @@ export const defaultContent: SiteContent = {
     {
       method: "GET",
       path: "/email",
-      value: "brady.s.haden@gmail.com",
-      url: "mailto:brady.s.haden@gmail.com",
+      value: "matias.alanis.job@gmail.com",
+      url: "mailto:matias.alanis.job@gmail.com",
       arrow: "↗",
       order: 2,
     },
     {
       method: "GET",
       path: "/linkedin",
-      value: "linkedin.com/in/brady-haden",
-      url: "https://www.linkedin.com/in/brady-haden/",
+      value: "linkedin.com/in/matiasalanis",
+      url: "https://www.linkedin.com/in/matiasalanis/",
       arrow: "↗",
       order: 3,
     },
     {
       method: "GET",
       path: "/github",
-      value: "github.com/bhaden94",
-      url: "https://github.com/bhaden94",
+      value: "github.com/Matias-Alanis",
+      url: "https://github.com/Matias-Alanis",
       arrow: "↗",
       order: 4,
     },

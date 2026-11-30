@@ -15,8 +15,6 @@ export function StatusBar({ settings }: { settings: SiteSettings }) {
         {detail ? <span className="sb-detail">· {detail}</span> : null}
       </span>
       <span className="sb-right">
-        <span className="sb-clearance">{settings.clearance}</span>
-        <span className="sb-sep">/</span>
         <span className="sb-location">{settings.location}</span>
       </span>
     </div>
