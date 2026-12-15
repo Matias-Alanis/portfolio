@@ -17,7 +17,7 @@ export const defaultContent: SiteContent = {
     brandMark: "ma",
     kicker:
       "// Semi-Senior Full-Stack Developer · React · React Native · TypeScript · MERN",
-    defaultLens: "hm",
+    defaultLens: "recruiter",
     isAvailable: true,
     availableLabel: "Available",
     availability: "open to semi-senior software engineering roles",
